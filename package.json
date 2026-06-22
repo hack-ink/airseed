@@ -5,6 +5,6 @@
     "cross-check": "node scripts/cross-check-address.mjs"
   },
   "dependencies": {
-    "ethers": "6.15"
+    "ethers": "6.17"
   }
 }
